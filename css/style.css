@@ -1,0 +1,104 @@
+
+/* ========================================
+   GENERAL PAGE STYLING
+======================================== */
+
+html, body {
+    min-height: 100%;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+/* Main content pushes footer to bottom */
+
+main {
+    flex: 1;
+}
+
+/* ========================================
+   NAVBAR
+======================================== */
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1020;
+}
+
+.navbar-brand {
+    font-weight: bold;
+}
+
+/* ========================================
+   FOOTER
+======================================== */
+
+.site-footer {
+    background-color: #212529;
+    color: white;
+    padding: 30px 20px;
+    margin-top: 0;
+    text-align: center;
+}
+
+.site-footer h5 {
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.site-footer p {
+    color: #adb5bd;
+    margin-bottom: 10px;
+}
+
+/* ========================================
+   WEBRING
+======================================== */
+
+.webring-container {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #343a40;
+    border-radius: 8px;
+    display: inline-block;
+}
+
+.webring-container a {
+    color: #ffffff;
+}
+
+.webring-container a:hover {
+    color: #adb5bd;
+}
+
+/* ========================================
+   COUNTRY FLAGS / IMAGES
+======================================== */
+
+.fixed-size-img {
+    width: 60px;
+    height: 60px;
+    display: block;
+    object-fit: contain;
+    margin: 0 auto;
+}
+
+/* ========================================
+   RESPONSIVE ADJUSTMENTS
+======================================== */
+
+@media (max-width: 576px) {
+    .site-footer {
+        padding: 25px 15px;
+    }
+
+    .webring-container {
+        max-width: 100%;
+    }
+}
